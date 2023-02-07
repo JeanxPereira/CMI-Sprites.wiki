@@ -1,3 +1,4 @@
+### Characters
 - [x] Cutthroat Bill
   - [x] 12234322 (0x00BAAE5C)
   - [x] 12313592 (0x00BBE3F8)
