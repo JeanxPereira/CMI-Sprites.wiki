@@ -68,7 +68,7 @@
 - [x] increment inventory arrow ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/increment-inventory-arrow.png)
 - [x] insurance money ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/insurance-money-icon-object.png)
 - [x] insurance policy ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/insurance-policy-icon-object.png)
-- [x] inventory bg objec ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/inventory-bg-object.png)
+- [x] inventory bg object ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/inventory-bg-object.png)
 - [x] inventory pistol ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/inventory-pistol-icon-object.png)
 - [x] ipecac flower ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/ipecac-flower-icon-object.png)
 - [x] jar lid ![](https://raw.githubusercontent.com/JeanxPereira/CMI-Sprites/transparent/ItemsTransparent/jar-lid-icon-object.png)
