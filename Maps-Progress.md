@@ -8,7 +8,7 @@
 ### Wally's Cannon Room Interiors
   - [x] Background
   - [x] Interactive Items
-  - [ ] Cannon {Color Palette is broken}
+  - [x] Cannon
 
 ### Wally's Cannon Room Exteriors
  - [x] Background
