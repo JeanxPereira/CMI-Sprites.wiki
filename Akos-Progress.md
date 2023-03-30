@@ -1,36 +1,39 @@
-### Characters Progress
-- [x] Blondbeard
-- [x] CabañaBoy
-- [x] Cannibals
-- [x] CaptainRottingham
-- [x] CharlesDeGoulash
-- [x] Cruff
-- [x] CutthroatBill
-- [x] DinghyDog
-- [x] EdwardVanHelgen
-- [x] ElaineMarley
-- [x] FeralChicken
-- [x] GriswaldGoodsoup
-- [x] HaggisMcMutton
-- [x] KennyFalmouth
-- [x] KingAndré
-- [x] Lafoot
-- [x] LeChimp
-- [x] LeChuck
-- [x] MadameXima
-- [x] MannyCalavera
-- [x] MinnieGoodsoup
-- [x] MontyMeringue
-- [x] Mort
-- [x] MrFossey
-- [x] Murray
-- [x] PalidoDomingo
-- [x] Pirates
-- [x] SlappyCromwell
-- [x] SnowConeGuy
-- [x] SpokesModel
-- [x] Stan
-- [x] VoodooLady
-- [x] Wally
-- [x] Welshman
-- [x] WharfRat
+# Characters Progress
+
+| Character           | Status              |Comment             |
+|---------------------|---------------------|--------------------|
+| Blondbeard          | :white_check_mark:  |
+| CabañaBoy           | :white_check_mark:  |
+| Cannibals           | :white_check_mark:  |
+| CaptainRottingham   | :white_check_mark:  |
+| CharlesDeGoulash    | :white_check_mark:  |
+| Cruff               | :x:                 |
+| CutthroatBill       | :white_check_mark:  |
+| DinghyDog           | :white_check_mark:  |
+| EdwardVanHelgen     | :white_check_mark:  |
+| ElaineMarley        | :white_check_mark:  |
+| FeralChicken        | :x:                 |
+| GriswaldGoodsoup    | :x:                 |
+| HaggisMcMutton      | :white_check_mark:  |
+| KennyFalmouth       | :x:                 |
+| KingAndré           | :white_check_mark:  |
+| Lafoot              | :x:                 |
+| LeChimp             | :x:                 |
+| LeChuck             | :white_check_mark:  |
+| MadameXima          | :x:                 |
+| MannyCalavera       | :x:                 |
+| MinnieGoodsoup      | :x:                 |
+| MontyMeringue       | :x:                 |
+| Mort                | :x:                 |
+| MrFossey            | :x:                 |
+| Murray              | :white_check_mark:  |
+| PalidoDomingo       | :x:                 |
+| Pirates             | :white_check_mark:  |
+| SlappyCromwell      | :x:                 |
+| SnowConeGuy         | :x:                 |
+| SpokesModel         | :x:                 |
+| Stan                | :white_check_mark:  |
+| VoodooLady          | :white_check_mark:  |
+| Wally               | :white_check_mark:  |
+| Welshman            | :x:                 |
+| WharfRat            | :x:                 |
