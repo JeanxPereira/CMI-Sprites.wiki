@@ -32,6 +32,7 @@
 | SlappyCromwell      | :x:                 |
 | SnowConeGuy         | :x:                 |
 | SpokesModel         | :x:                 |
+| StuBoyle            | :x:                 |
 | Stan                | :white_check_mark:  |
 | VoodooLady          | :white_check_mark:  |
 | Wally               | :white_check_mark:  |
