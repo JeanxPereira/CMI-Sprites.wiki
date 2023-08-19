@@ -2,6 +2,7 @@
 
 | Character                 | Status              |Comment             |
 |---------------------------|---------------------|--------------------|
+| Bananahead                | :white_check_mark:  |
 | Blondbeard                | :white_check_mark:  |
 | Cabaña Boy                | :white_check_mark:  |
 | Cannibals                 | :white_check_mark:  |
@@ -21,6 +22,7 @@
 | LeChimp                   | :x:                 |
 | LeChuck                   | :white_check_mark:  |
 | Lemonhead                 | :white_check_mark:  |
+| Los Caníbales             | :white_check_mark:  |
 | MadameXima                | :x:                 |
 | MannyCalavera             | :x:                 |
 | MinnieGoodsoup            | :x:                 |
@@ -29,6 +31,7 @@
 | MrFossey                  | :x:                 |
 | Murray                    | :white_check_mark:  |
 | PalidoDomingo             | :x:                 |
+| Pineapplehead             | :x:                 |
 | Pirates                   | :white_check_mark:  |
 | SlappyCromwell            | :x:                 |
 | SnowConeGuy               | :x:                 |
