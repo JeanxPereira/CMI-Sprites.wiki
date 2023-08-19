@@ -37,7 +37,7 @@
 | SnowConeGuy               | :x:                 |
 | SpokesModel               | :x:                 |
 | StuBoyle                  | :x:                 |
-| Stan                      | :white_check_mark:  |
+| Stan S. Stanman           | :white_check_mark:  |
 | VoodooLady                | :white_check_mark:  |
 | Wally                     | :white_check_mark:  |
 | Welshman                  | :x:                 |
