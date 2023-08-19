@@ -20,6 +20,7 @@
 | Lafoot                    | :x:                 |
 | LeChimp                   | :x:                 |
 | LeChuck                   | :white_check_mark:  |
+| Lemonhead                 | :white_check_mark:  |
 | MadameXima                | :x:                 |
 | MannyCalavera             | :x:                 |
 | MinnieGoodsoup            | :x:                 |
