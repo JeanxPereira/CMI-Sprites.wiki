@@ -3,7 +3,7 @@
   - [x] Cannon
   - [x] Wall Shoots
   - [x] Boat Pirates
-  - [ ] Boat Pirates (Water Animations)
+  - [ ] Boat Pirates (Water Animations correctly)
 
 ### Wally's Cannon Room Interiors
   - [x] Background
